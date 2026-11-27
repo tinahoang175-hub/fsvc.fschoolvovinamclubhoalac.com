@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỳ Thi Thăng Đai Sơ Đẳng Lần VI Năm 2027 - FSVC THPT FPT Hà Nội</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- CHỈ SỬ DỤNG ĐÚNG 2 FONT CHỮ:
+         1. Roboto Slab (800, 900): Font cứng, có chân dày dặn giống ảnh mẫu cho các tiêu đề mục lớn.
+         2. Montserrat (300, 400, 700 italic): Font không chân cho toàn bộ nội dung (mảnh 300/400) và tiêu đề nhỏ của nội dung (700 in đậm + in nghiêng).
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;1,700&family=Roboto+Slab:wght@800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Montserrat"', 'sans-serif'],
+                        slab: ['"Roboto Slab"', 'serif'],
+                    },
+                    colors: {
+                        fsvc: {
+                            black: '#05070B',
+                            carbon: '#090D16',
+                            surface: '#0F1624',
+                            blue: '#1858F0',
+                            electric: '#3B82F6',
+                            cyan: '#38BDF8',
+                            deepBlue: '#0C2D82',
+                            logoRed: '#FF0A0A',
+                            gold: '#FACC15'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #05070B;
+            color: #E2E8F0;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            overflow-x: hidden;
+        }
+
+        /* 1. TIÊU ĐỀ MỤC LỚN: Font cứng, có chân dày như ảnh mẫu "ĐƠN VỊ TỔ CHỨC" */
+        .slab-blue-glow {
+            font-family: 'Roboto Slab', serif;
+            font-weight: 900;
+            background: linear-gradient(135deg, #38BDF8 0%, #1D63FF 45%, #7DD3FC 75%, #1858F0 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.35));
+        }
+
+        .major-heading {
+            font-family: 'Roboto Slab', serif;
+            font-weight: 800;
+            color: #38BDF8;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            text-shadow: 0 0 22px rgba(56, 189, 248, 0.32);
+        }
+
+        .major-heading-plain {
+            font-family: 'Roboto Slab', serif;
+            font-weight: 800;
+        }
+
+        /* 2. TIÊU ĐỀ NHỎ CỦA NỘI DUNG: Font Montserrat in đậm và in nghiêng */
+        .sub-heading {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        .section-heading-bar {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.35rem 1.1rem;
+            border-radius: 9999px;
+            background: rgba(24, 88, 240, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.42);
+            color: #38BDF8;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            font-style: italic;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            box-shadow: 0 0 18px rgba(24, 88, 240, 0.22);
+        }
+
+        /* Thanh điều hướng kính tối điểm Light Xanh */
+        .fsvc-nav {
+            background: rgba(9, 13, 22, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.85), 0 0 24px rgba(24, 88, 240, 0.16);
+        }
+
+        /* Hiệu ứng sóng năng lượng xanh mượt mà ở Hero */
+        @keyframes waveDriftSlow {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(-3.5%); }
+            100% { transform: translateX(0); }
+        }
+
+        @keyframes waveDriftReverse {
+            0% { transform: translateX(-3%); }
+            50% { transform: translateX(2.5%); }
+            100% { transform: translateX(-3%); }
+        }
+
+        .wave-layer-primary {
+            animation: waveDriftSlow 15s ease-in-out infinite;
+        }
+
+        .wave-layer-secondary {
+            animation: waveDriftReverse 20s ease-in-out infinite;
+        }
+
+        /* Thẻ chuyên nghiệp tông Đen điểm Light Xanh */
+        .fsvc-card {
+            background: linear-gradient(160deg, rgba(15, 22, 36, 0.96) 0%, rgba(7, 10, 17, 0.99) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .fsvc-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(56, 189, 248, 0.55);
+            box-shadow: 0 16px 34px rgba(0, 0, 0, 0.8), 0 0 26px rgba(24, 88, 240, 0.28);
+        }
+
+        /* Form Input Style */
+        .fsvc-input {
+            background: rgba(5, 7, 11, 0.85);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            color: #F8FAFC;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            transition: all 0.2s ease;
+        }
+
+        .fsvc-input:focus {
+            outline: none;
+            border-color: #38BDF8;
+            box-shadow: 0 0 16px rgba(56, 189, 248, 0.28);
+        }
+
+        .fsvc-input::placeholder {
+            color: #64748B;
+            font-weight: 300;
+        }
+
+        /* Bong bóng chọn cấp đai */
+        .belt-bubble {
+            transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .belt-bubble.active {
+            background: linear-gradient(135deg, #1858F0 0%, #0C2D82 100%);
+            border-color: #38BDF8;
+            color: #FFFFFF;
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.55);
+            transform: translateY(-3px) scale(1.04);
+        }
+
+        /* Dải đai trang trí ngăn cách giữa các section */
+        .belt-divider {
+            position: relative;
+            height: 18px;
+            background: linear-gradient(90deg, transparent 0%, #0C2D82 15%, #1858F0 50%, #0C2D82 85%, transparent 100%);
+            box-shadow: 0 0 25px rgba(24, 88, 240, 0.45);
+        }
+        .belt-divider::before,
+        .belt-divider::after {
+            content: '';
+            position: absolute;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            border-top: 1px dashed rgba(255, 255, 255, 0.45);
+        }
+        .belt-divider::before { top: 4px; }
+        .belt-divider::after { bottom: 4px; }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #05070B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E3A8A;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3B82F6;
+        }
+    </style>
+</head>
+<body class="font-sans font-light antialiased selection:bg-fsvc-blue selection:text-white">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-4 inset-x-0 z-50 px-4">
+        <nav class="fsvc-nav max-w-6xl mx-auto rounded-2xl px-4 sm:px-5 py-2.5 flex items-center justify-between gap-3">
+            <!-- CỤM BÊN TRÁI: Nút Đăng ký (theo yêu cầu) + Logo FSVC -->
+            <div class="flex items-center gap-3 sm:gap-4">
+                <!-- NÚT ĐĂNG KÝ GÓC TRÁI: Ấn vào hiện giao diện điền thông tin đăng ký Đại diện lớp -->
+                <button type="button" id="btn-nav-register" onclick="switchView('register')" class="sub-heading inline-flex items-center gap-2 bg-gradient-to-r from-fsvc-blue to-fsvc-cyan hover:from-blue-500 hover:to-sky-300 text-fsvc-black text-xs sm:text-sm uppercase tracking-wider px-4 py-2.5 rounded-xl border border-fsvc-cyan shadow-[0_0_20px_rgba(56,189,248,0.45)] transition cursor-pointer shrink-0">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>Đăng ký</span>
+                </button>
+
+                <!-- Logo CLB FSVC (Ấn vào quay về trang Điều lệ) -->
+                <button type="button" onclick="switchView('charter')" class="flex items-center gap-3 group shrink-0 text-left cursor-pointer">
+                    <div class="h-11 px-3 rounded-xl bg-black border border-fsvc-cyan/45 shadow-[0_0_16px_rgba(24,88,240,0.35)] flex flex-col items-center justify-center group-hover:border-fsvc-cyan transition">
+                        <div class="flex items-center gap-1.5 w-full">
+                            <span class="h-[1px] flex-1 bg-white/75"></span>
+                            <span class="text-[6.5px] tracking-[0.18em] text-white font-sans font-light uppercase whitespace-nowrap">FPT EDUCATION</span>
+                            <span class="h-[1px] flex-1 bg-white/75"></span>
+                        </div>
+                        <div class="major-heading-plain italic text-xl leading-none tracking-tighter mt-0.5">
+                            <span class="text-[#FF0A0A]">FS</span><span class="text-white">VC</span>
+                        </div>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="sub-heading text-fsvc-cyan text-sm leading-none tracking-wide uppercase">FSVC • THPT FPT HÀ NỘI</p>
+                        <p class="text-[11px] text-slate-300 tracking-wider mt-1 uppercase font-sans font-light">Bộ Môn Vovinam Việt Võ Đạo</p>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Menu Điều hướng Điều lệ (Tự động ẩn/hiện nút quay lại khi đang ở trang Đăng ký) -->
+            <div id="charter-nav-links" class="hidden lg:flex items-center gap-5 text-sm font-sans font-light text-slate-200">
+                <a href="#muc-dich" class="hover:text-fsvc-cyan transition">Mục đích & Thời gian</a>
+                <a href="#cap-dai" class="hover:text-fsvc-cyan transition">Chương trình & Cấp đai</a>
+                <a href="#vo-dao-the-luc" class="hover:text-fsvc-cyan transition">Võ đạo & Thể lực</a>
+                <a href="#ho-so-dang-ky" class="hover:text-fsvc-cyan transition">Hồ sơ & Lịch tập</a>
+            </div>
+
+            <!-- Nút chuyển đổi trạng thái bên phải -->
+            <div class="flex items-center gap-2 shrink-0">
+                <button type="button" id="btn-nav-charter" onclick="switchView('charter')" class="sub-heading inline-flex items-center gap-2 bg-fsvc-surface hover:bg-slate-800 text-sky-200 text-xs sm:text-sm uppercase tracking-wider px-4 py-2.5 rounded-xl border border-fsvc-cyan/45 transition cursor-pointer">
+                    <i class="fa-solid fa-scroll text-fsvc-cyan"></i>
+                    <span>Điều lệ</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- VIEW 1: TRANG ĐIỀU LỆ KỲ THI (GIỮ NGUYÊN NỘI DUNG GIỚI THIỆU HIỆN TẠI) -->
+    <!-- ===================================================================== -->
+    <main id="view-charter" class="block">
+        <!-- HERO SECTION -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center pt-28 pb-24 overflow-hidden bg-fsvc-black">
+            <!-- Nguồn sáng Light Xanh nền -->
+            <div class="absolute inset-0 pointer-events-none">
+                <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[400px] bg-fsvc-blue/25 rounded-full blur-[140px]"></div>
+                <div class="absolute bottom-1/4 left-1/4 w-[420px] h-[260px] bg-fsvc-cyan/15 rounded-full blur-[120px]"></div>
+            </div>
+
+            <!-- Vật trang trí: Hai dải đai Vovinam xanh vắt chéo nghệ thuật ở góc nền Hero -->
+            <div class="absolute inset-0 pointer-events-none overflow-hidden opacity-30">
+                <div class="absolute -top-12 -left-24 w-[520px] h-10 bg-gradient-to-r from-fsvc-deepBlue via-fsvc-blue to-fsvc-cyan -rotate-[28deg] border-y border-white/30 shadow-[0_0_30px_rgba(24,88,240,0.6)]"></div>
+                <div class="absolute top-4 -left-20 w-[460px] h-6 bg-gradient-to-r from-fsvc-deepBlue via-fsvc-electric to-transparent -rotate-[28deg] opacity-70"></div>
+
+                <div class="absolute -top-12 -right-24 w-[520px] h-10 bg-gradient-to-l from-fsvc-deepBlue via-fsvc-blue to-fsvc-cyan rotate-[28deg] border-y border-white/30 shadow-[0_0_30px_rgba(24,88,240,0.6)]"></div>
+                <div class="absolute top-4 -right-20 w-[460px] h-6 bg-gradient-to-l from-fsvc-deepBlue via-fsvc-electric to-transparent rotate-[28deg] opacity-70"></div>
+            </div>
+
+            <!-- Hiệu ứng sóng năng lượng Light Xanh ở đáy Hero -->
+            <div class="absolute inset-x-0 bottom-0 h-56 pointer-events-none overflow-hidden opacity-90">
+                <svg class="wave-layer-primary w-[112%] max-w-none h-full" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="waveBlueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#0C2D82" stop-opacity="0.42" />
+                            <stop offset="50%" stop-color="#1858F0" stop-opacity="0.58" />
+                            <stop offset="100%" stop-color="#0C2D82" stop-opacity="0.42" />
+                        </linearGradient>
+                    </defs>
+                    <path fill="url(#waveBlueGrad)" d="M0,192L60,186.7C120,181,240,171,360,181.3C480,192,600,224,720,224C840,224,960,192,1080,176C1200,160,1320,160,1380,160L1440,160L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+                </svg>
+                <svg class="wave-layer-secondary absolute inset-0 w-[112%] max-w-none h-full" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="waveCyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.08" />
+                            <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28" />
+                            <stop offset="100%" stop-color="#1858F0" stop-opacity="0.14" />
+                        </linearGradient>
+                    </defs>
+                    <path fill="url(#waveCyanGrad)" d="M0,240L80,229.3C160,219,320,197,480,202.7C640,208,800,240,960,245.3C1120,251,1280,229,1360,218.7L1440,208L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
+                </svg>
+            </div>
+
+            <!-- Nội dung chính Hero -->
+            <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+                <!-- Đơn vị tổ chức -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-4 py-1.5 rounded-full bg-fsvc-surface/90 border border-fsvc-cyan/40 shadow-[0_0_20px_rgba(24,88,240,0.25)] mb-6">
+                    <span class="sub-heading text-xs tracking-widest text-fsvc-cyan uppercase">Trường THPT FPT Hà Nội</span>
+                    <span class="text-slate-400 font-sans font-light">•</span>
+                    <span class="sub-heading text-xs tracking-wider text-sky-200 uppercase">Bộ Môn Vovinam & CLB FSVC</span>
+                </div>
+
+                <!-- Logo CLB FSVC -->
+                <div class="mx-auto mb-7 w-52 sm:w-64 rounded-2xl bg-black border border-fsvc-cyan/50 shadow-[0_0_40px_rgba(24,88,240,0.45)] px-6 py-4 flex flex-col items-center justify-center">
+                    <div class="flex items-center gap-2 w-full mb-1">
+                        <span class="h-[1.5px] flex-1 bg-white/80"></span>
+                        <span class="text-[10px] tracking-[0.22em] text-white font-sans font-light uppercase whitespace-nowrap">FPT EDUCATION</span>
+                        <span class="h-[1.5px] flex-1 bg-white/80"></span>
+                    </div>
+                    <div class="major-heading-plain italic text-5xl sm:text-6xl leading-none tracking-tight select-none">
+                        <span class="text-[#FF0A0A] drop-shadow-[0_0_12px_rgba(255,10,10,0.45)]">FS</span><span class="text-white drop-shadow-[0_0_12px_rgba(255,255,255,0.25)]">VC</span>
+                    </div>
+                </div>
+
+                <!-- TIÊU ĐỀ MỤC LỚN CHÍNH -->
+                <h1 class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl uppercase tracking-tight leading-[1.12] mb-5">
+                    <span class="slab-blue-glow block">
+                        KỲ THI THĂNG ĐAI SƠ ĐẲNG
+                    </span>
+                    <span class="major-heading-plain block text-fsvc-cyan mt-1.5 drop-shadow-[0_0_24px_rgba(56,189,248,0.45)]">
+                        LẦN VI NĂM 2027
+                    </span>
+                </h1>
+
+                <!-- Nội dung -->
+                <p class="max-w-2xl mx-auto text-slate-200 font-sans font-light text-base sm:text-lg leading-relaxed mb-8">
+                    Điều lệ chính thức Kỳ thi thăng cấp Vovinam Việt Võ Đạo trường THPT FPT Hà Nội — Kỷ niệm <span class="sub-heading text-fsvc-cyan">89 năm thành lập Môn phái (1938 – 2027)</span>.
+                </p>
+
+                <!-- Thông tin nhanh Thời gian & Địa điểm -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-3xl mx-auto mb-9">
+                    <div class="bg-fsvc-surface/90 border border-fsvc-cyan/35 rounded-xl px-4 py-3.5 flex items-center justify-center gap-3 shadow-[0_0_20px_rgba(24,88,240,0.18)]">
+                        <i class="fa-solid fa-calendar-day text-fsvc-cyan text-lg"></i>
+                        <div class="text-left">
+                            <p class="sub-heading text-[11px] uppercase tracking-wider text-slate-300">Ngày thi chính thức</p>
+                            <p class="font-sans font-normal text-sky-300 text-lg tracking-wide">05 / 01 / 2027</p>
+                        </div>
+                    </div>
+                    <div class="bg-fsvc-surface/90 border border-fsvc-cyan/35 rounded-xl px-4 py-3.5 flex items-center justify-center gap-3 shadow-[0_0_20px_rgba(24,88,240,0.18)]">
+                        <i class="fa-solid fa-location-dot text-fsvc-cyan text-lg"></i>
+                        <div class="text-left">
+                            <p class="sub-heading text-[11px] uppercase tracking-wider text-slate-300">Địa điểm tổ chức</p>
+                            <p class="font-sans font-normal text-sky-300 text-lg tracking-wide">THPT FPT Hà Nội</p>
+                        </div>
+                    </div>
+                    <div class="bg-fsvc-surface/90 border border-fsvc-cyan/35 rounded-xl px-4 py-3.5 flex items-center justify-center gap-3 shadow-[0_0_20px_rgba(24,88,240,0.18)]">
+                        <i class="fa-solid fa-award text-fsvc-cyan text-lg"></i>
+                        <div class="text-left">
+                            <p class="sub-heading text-[11px] uppercase tracking-wider text-slate-300">Cấp đai sát hạch</p>
+                            <p class="font-sans font-normal text-fsvc-cyan text-lg tracking-wide">Lam đai → Lam III</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nút điều hướng -->
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <button type="button" onclick="switchView('register')" class="sub-heading bg-gradient-to-r from-fsvc-blue to-fsvc-cyan hover:from-blue-500 hover:to-sky-300 text-fsvc-black uppercase tracking-wider px-7 py-3.5 rounded-xl border border-fsvc-cyan shadow-[0_0_28px_rgba(56,189,248,0.45)] transition flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-file-signature text-sm"></i>
+                        <span>Đăng ký danh sách thi theo lớp</span>
+                    </button>
+                    <a href="#cap-dai" class="sub-heading bg-fsvc-surface hover:bg-slate-800 text-sky-200 uppercase tracking-wider px-7 py-3.5 rounded-xl border border-fsvc-cyan/45 transition flex items-center gap-2">
+                        <span>Nội dung thi từng cấp đai</span>
+                        <i class="fa-solid fa-arrow-down text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- DẢI ĐAI TRANG TRÍ NGĂN CÁCH SECTION 1 -->
+        <div class="belt-divider flex items-center justify-center">
+            <div class="w-12 h-7 rounded-md bg-fsvc-blue border border-fsvc-cyan shadow-[0_0_18px_rgba(56,189,248,0.75)] flex items-center justify-center">
+                <span class="sub-heading text-[10px] text-white tracking-widest">FSVC</span>
+            </div>
+        </div>
+
+        <!-- SECTION 1: MỤC ĐÍCH & ĐIỀU 1 -->
+        <section id="muc-dich" class="py-20 px-4 bg-fsvc-carbon">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <div class="section-heading-bar mb-3">
+                        <span>Điều lệ khóa thi 05/01/2027</span>
+                    </div>
+                    <h2 class="major-heading text-3xl sm:text-4xl">
+                        Mục Đích & Thông Tin Chung
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <!-- Mục đích -->
+                    <div class="lg:col-span-7 fsvc-card rounded-2xl p-7 border-l-4 border-l-fsvc-cyan">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-fsvc-blue/20 border border-fsvc-cyan/40 flex items-center justify-center text-fsvc-cyan">
+                                <i class="fa-solid fa-flag"></i>
+                            </div>
+                            <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase">1. Mục đích kỳ thi</h3>
+                        </div>
+                        <ul class="space-y-4 text-slate-200 font-sans font-light leading-relaxed">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fsvc-cyan mt-1.5 text-xs"></i>
+                                <span>Chào mừng kỷ niệm các ngày lễ quan trọng của môn phái: <span class="sub-heading text-fsvc-cyan">89 năm thành lập Môn phái Vovinam Việt Võ Đạo (1938 – 2027)</span>.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-fsvc-cyan mt-1.5 text-xs"></i>
+                                <span>Đánh giá quá trình huấn luyện và luyện tập của môn sinh, võ sinh và phong trào tập luyện Vovinam của <span class="sub-heading text-sky-200">trường THPT FPT Hà Nội</span>, tạo điều kiện thăng tiến về đẳng cấp.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Điều 1: Thời gian và địa điểm -->
+                    <div class="lg:col-span-5 fsvc-card rounded-2xl p-7 border-l-4 border-l-sky-300 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-lg bg-fsvc-cyan/15 border border-fsvc-cyan/40 flex items-center justify-center text-fsvc-cyan">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase">Điều 1. Thời gian & Địa điểm</h3>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="p-4 rounded-xl bg-black/55 border border-fsvc-cyan/20">
+                                    <p class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan mb-1">
+                                        1. Thời gian tổ chức
+                                    </p>
+                                    <p class="text-lg font-sans font-normal text-white">Ngày 05/01/2027</p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-black/55 border border-fsvc-cyan/20">
+                                    <p class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan mb-1">
+                                        2. Địa điểm thi
+                                    </p>
+                                    <p class="text-lg font-sans font-normal text-white">Trường THPT FPT Hà Nội</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DẢI ĐAI TRANG TRÍ NGĂN CÁCH SECTION 2 -->
+        <div class="belt-divider flex items-center justify-center">
+            <div class="w-12 h-7 rounded-md bg-fsvc-blue border border-fsvc-cyan shadow-[0_0_18px_rgba(56,189,248,0.75)] flex items-center justify-center">
+                <span class="sub-heading text-[10px] text-white tracking-widest">FSVC</span>
+            </div>
+        </div>
+
+        <!-- SECTION 2: ĐIỀU 2 - MÔ PHỎNG ĐAI & NỘI DUNG THI TỪNG CẤP -->
+        <section id="cap-dai" class="py-20 px-4 bg-fsvc-black relative">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <div class="section-heading-bar mb-3">
+                        <span>Điều 2 • Chương trình sát hạch</span>
+                    </div>
+                    <h2 class="major-heading text-3xl sm:text-4xl">
+                        Cấp Đai & Nội Dung Thi Chuyên Môn
+                    </h2>
+                    <p class="text-slate-300 font-sans font-light text-sm sm:text-base mt-2">Chọn cấp đai bên dưới để xem chi tiết bài thi tương ứng</p>
+                </div>
+
+                <!-- KHU VỰC HIỂN THỊ ĐAI -->
+                <div class="fsvc-card rounded-3xl p-6 sm:p-10 mb-8 border border-fsvc-cyan/35 relative overflow-hidden">
+                    <div class="hidden md:block absolute -left-16 top-10 w-56 h-5 bg-fsvc-blue/25 border-y border-fsvc-cyan/30 -rotate-45 pointer-events-none"></div>
+                    <div class="hidden md:block absolute -right-16 top-10 w-56 h-5 bg-fsvc-blue/25 border-y border-fsvc-cyan/30 rotate-45 pointer-events-none"></div>
+
+                    <div class="flex flex-col items-center relative z-10">
+                        <!-- Đồ họa Đai Vovinam Sơ Đẳng -->
+                        <div class="relative w-full max-w-md h-44 flex items-center justify-center mb-4">
+                            <div class="absolute w-72 h-28 bg-fsvc-blue/35 rounded-full blur-2xl"></div>
+                            <svg viewBox="0 0 420 170" class="w-full h-full drop-shadow-[0_14px_26px_rgba(24,88,240,0.45)]">
+                                <rect x="30" y="54" width="360" height="26" rx="8" fill="#1858F0" stroke="#38BDF8" stroke-width="1.5"/>
+                                <line x1="34" y1="60" x2="386" y2="60" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                                <line x1="34" y1="74" x2="386" y2="74" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+                                <path d="M188 76 L132 146 L160 156 L206 82 Z" fill="#1550DF" stroke="#38BDF8" stroke-width="1.5"/>
+                                <path d="M232 76 L288 146 L260 156 L214 82 Z" fill="#1550DF" stroke="#38BDF8" stroke-width="1.5"/>
+                                <rect x="188" y="47" width="44" height="38" rx="9" fill="#1D63FF" stroke="#38BDF8" stroke-width="1.8"/>
+
+                                <g id="stripe-1" class="opacity-0 transition-opacity duration-300">
+                                    <polygon points="145,129 170,139 166,145 141,135" fill="#FACC15"/>
+                                    <polygon points="275,129 250,139 254,145 279,135" fill="#FACC15"/>
+                                </g>
+                                <g id="stripe-2" class="opacity-0 transition-opacity duration-300">
+                                    <polygon points="153,118 178,128 174,134 149,124" fill="#FACC15"/>
+                                    <polygon points="267,118 242,128 246,134 271,124" fill="#FACC15"/>
+                                </g>
+                                <g id="stripe-3" class="opacity-0 transition-opacity duration-300">
+                                    <polygon points="161,107 186,117 182,123 157,113" fill="#FACC15"/>
+                                    <polygon points="259,107 234,117 238,123 263,113" fill="#FACC15"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <!-- Tên cấp đai đang chọn -->
+                        <div class="text-center mb-6">
+                            <span id="belt-badge" class="sub-heading inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs uppercase tracking-widest bg-fsvc-blue/20 text-fsvc-cyan border border-fsvc-cyan/40 mb-1.5">
+                                Cấp Sơ Đẳng 1 • Lam Trơn (0 vạch vàng)
+                            </span>
+                            <h3 id="belt-title" class="sub-heading text-3xl text-sky-200 uppercase tracking-wide">
+                                Thi lên Lam đai
+                            </h3>
+                        </div>
+
+                        <!-- CÁC BONG BÓNG CẤP ĐAI PHÍA DƯỚI ĐAI -->
+                        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-8" role="tablist" aria-label="Chọn cấp đai">
+                            <button type="button" onclick="selectBelt(0)" id="bubble-0" class="belt-bubble active px-5 py-3 rounded-full bg-fsvc-surface border border-fsvc-cyan/25 sub-heading text-sm sm:text-base uppercase tracking-wider text-slate-200 flex items-center gap-2.5 cursor-pointer">
+                                <span class="w-3 h-3 rounded-full bg-fsvc-blue border border-fsvc-cyan/80"></span>
+                                <span>Lam trơn</span>
+                            </button>
+
+                            <button type="button" onclick="selectBelt(1)" id="bubble-1" class="belt-bubble px-5 py-3 rounded-full bg-fsvc-surface border border-fsvc-cyan/25 sub-heading text-sm sm:text-base uppercase tracking-wider text-slate-200 flex items-center gap-2.5 cursor-pointer">
+                                <span class="w-3 h-3 rounded-full bg-fsvc-blue border border-fsvc-gold"></span>
+                                <span>Lam I</span>
+                            </button>
+
+                            <button type="button" onclick="selectBelt(2)" id="bubble-2" class="belt-bubble px-5 py-3 rounded-full bg-fsvc-surface border border-fsvc-cyan/25 sub-heading text-sm sm:text-base uppercase tracking-wider text-slate-200 flex items-center gap-2.5 cursor-pointer">
+                                <span class="w-3 h-3 rounded-full bg-fsvc-blue border border-fsvc-gold"></span>
+                                <span>Lam II</span>
+                            </button>
+
+                            <button type="button" onclick="selectBelt(3)" id="bubble-3" class="belt-bubble px-5 py-3 rounded-full bg-fsvc-surface border border-fsvc-cyan/25 sub-heading text-sm sm:text-base uppercase tracking-wider text-slate-200 flex items-center gap-2.5 cursor-pointer">
+                                <span class="w-3 h-3 rounded-full bg-fsvc-blue border border-fsvc-gold"></span>
+                                <span>Lam III</span>
+                            </button>
+                        </div>
+
+                        <!-- Khung hiển thị chi tiết nội dung thi -->
+                        <div id="belt-detail-box" class="w-full max-w-3xl bg-black/65 border border-fsvc-cyan/35 rounded-2xl p-6 sm:p-7 shadow-[0_0_24px_rgba(24,88,240,0.15)]">
+                            <!-- Render bằng JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Danh sách tổng quan cả 4 cấp đai -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Lam Đai -->
+                    <div class="fsvc-card rounded-2xl p-6">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <h4 class="sub-heading text-xl text-fsvc-cyan uppercase">1. Thi lên Lam đai (Lam trơn)</h4>
+                            <span class="sub-heading text-xs px-2.5 py-1 rounded bg-fsvc-blue/20 text-fsvc-cyan border border-fsvc-cyan/35 shrink-0">0 vạch vàng</span>
+                        </div>
+                        <ul class="space-y-2 text-slate-200 font-sans font-light text-sm leading-relaxed">
+                            <li>• 6 bộ kỹ thuật cơ bản (đấm, đá, chém, gạt, chỏ, tấn)</li>
+                            <li>• Chiến lược 1 – 5</li>
+                            <li>• 12 Kỹ thuật khóa gỡ trình độ 1</li>
+                        </ul>
+                        <p class="mt-3 text-xs font-sans font-light text-fsvc-cyan bg-fsvc-blue/15 border border-fsvc-cyan/25 rounded-lg px-3 py-2">
+                            <span class="sub-heading text-sky-200">Note:</span> Nội dung khóa gỡ đánh đôi.
+                        </p>
+                    </div>
+
+                    <!-- Lam Đai I -->
+                    <div class="fsvc-card rounded-2xl p-6">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <h4 class="sub-heading text-xl text-fsvc-cyan uppercase">2. Thi lên Lam đai I</h4>
+                            <span class="sub-heading text-xs px-2.5 py-1 rounded bg-fsvc-blue/20 text-fsvc-cyan border border-fsvc-cyan/35 shrink-0">1 vạch vàng</span>
+                        </div>
+                        <ul class="space-y-2 text-slate-200 font-sans font-light text-sm leading-relaxed">
+                            <li>• Nhập Môn quyền</li>
+                            <li>• Chiến lược 6 – 10</li>
+                            <li>• 12 kỹ thuật phản đòn đấm trình độ 1 (Đánh đôi)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Lam Đai II -->
+                    <div class="fsvc-card rounded-2xl p-6">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <h4 class="sub-heading text-xl text-fsvc-cyan uppercase">3. Thi lên Lam đai II</h4>
+                            <span class="sub-heading text-xs px-2.5 py-1 rounded bg-fsvc-blue/20 text-fsvc-cyan border border-fsvc-cyan/35 shrink-0">2 vạch vàng</span>
+                        </div>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-slate-200 font-sans font-light text-sm leading-relaxed">
+                            <li>• Thập Tự quyền</li>
+                            <li>• Chiến lược 11 – 15</li>
+                            <li>• Phản đòn nắm tóc</li>
+                            <li>• Phản đòn nắm tay</li>
+                            <li>• Phản đòn đá trình độ 1</li>
+                            <li>• Khóa tay dắt 3, 4</li>
+                            <li>• Đòn chân 1 – 4</li>
+                            <li>• Ôm sau vòng gáy</li>
+                        </ul>
+                        <p class="mt-3 text-xs font-sans font-light text-fsvc-cyan bg-fsvc-blue/15 border border-fsvc-cyan/25 rounded-lg px-3 py-2">
+                            <span class="sub-heading text-sky-200">Note:</span> Các nội dung phản đòn, đòn chân đánh đôi.
+                        </p>
+                    </div>
+
+                    <!-- Lam Đai III -->
+                    <div class="fsvc-card rounded-2xl p-6">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <h4 class="sub-heading text-xl text-fsvc-cyan uppercase">4. Thi lên Lam đai III</h4>
+                            <span class="sub-heading text-xs px-2.5 py-1 rounded bg-fsvc-blue/20 text-fsvc-cyan border border-fsvc-cyan/35 shrink-0">3 vạch vàng</span>
+                        </div>
+                        <ul class="space-y-2 text-slate-200 font-sans font-light text-sm leading-relaxed">
+                            <li>• Long Hổ Quyền</li>
+                            <li>• Chiến lược 16 – 20</li>
+                            <li>• Khóa tay dắt 5, 6</li>
+                            <li>• Song luyện 1</li>
+                            <li>• Xô ẩn đạp bụng 1, 2</li>
+                        </ul>
+                        <p class="mt-3 text-xs font-sans font-light text-fsvc-cyan bg-fsvc-blue/15 border border-fsvc-cyan/25 rounded-lg px-3 py-2">
+                            <span class="sub-heading text-sky-200">Note:</span> Các nội dung phản đòn, Song luyện đánh đôi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DẢI ĐAI TRANG TRÍ NGĂN CÁCH SECTION 3 -->
+        <div class="belt-divider flex items-center justify-center">
+            <div class="w-12 h-7 rounded-md bg-fsvc-blue border border-fsvc-cyan shadow-[0_0_18px_rgba(56,189,248,0.75)] flex items-center justify-center">
+                <span class="sub-heading text-[10px] text-white tracking-widest">FSVC</span>
+            </div>
+        </div>
+
+        <!-- SECTION 3: VÕ ĐẠO, THỂ LỰC & KHEN THƯỞNG -->
+        <section id="vo-dao-the-luc" class="py-20 px-4 bg-fsvc-carbon">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <div class="section-heading-bar mb-3">
+                        <span>Điều 2 (Tiếp theo)</span>
+                    </div>
+                    <h2 class="major-heading text-3xl sm:text-4xl">
+                        Võ Đạo, Thể Lực & Khen Thưởng
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Võ đạo -->
+                    <div class="fsvc-card rounded-2xl p-7">
+                        <div class="w-12 h-12 rounded-xl bg-fsvc-blue/20 border border-fsvc-cyan/40 flex items-center justify-center text-fsvc-cyan text-xl mb-5">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-3">Phần Thi Võ Đạo</h3>
+                        <p class="text-slate-300 font-sans font-light text-sm leading-relaxed mb-4">
+                            Các võ sinh, môn sinh sẽ thực hiện bài thi lý thuyết theo hình thức trắc nghiệm:
+                        </p>
+                        <div class="bg-black/55 border border-fsvc-cyan/25 rounded-xl p-4 flex items-center justify-between">
+                            <div>
+                                <span class="sub-heading block text-xs text-slate-300 uppercase">Số lượng</span>
+                                <span class="font-sans font-normal text-xl text-fsvc-cyan">10 Câu Hỏi</span>
+                            </div>
+                            <div class="h-8 w-px bg-fsvc-cyan/20"></div>
+                            <div class="text-right">
+                                <span class="sub-heading block text-xs text-slate-300 uppercase">Thời gian</span>
+                                <span class="font-sans font-normal text-xl text-sky-200">15 Phút</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thể lực -->
+                    <div class="fsvc-card rounded-2xl p-7">
+                        <div class="w-12 h-12 rounded-xl bg-fsvc-blue/20 border border-fsvc-cyan/40 flex items-center justify-center text-fsvc-cyan text-xl mb-5">
+                            <i class="fa-solid fa-dumbbell"></i>
+                        </div>
+                        <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-3">Phần Thi Thể Lực</h3>
+                        <p class="text-slate-300 font-sans font-light text-sm leading-relaxed mb-4">
+                            Chống đẩy kết hợp bật công lực:
+                        </p>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-black/55 border border-fsvc-cyan/30 rounded-xl p-4 text-center">
+                                <span class="sub-heading block text-xs text-slate-300 uppercase mb-1">Nam</span>
+                                <span class="font-sans font-normal text-2xl text-fsvc-cyan">15 lần</span>
+                            </div>
+                            <div class="bg-black/55 border border-fsvc-cyan/30 rounded-xl p-4 text-center">
+                                <span class="sub-heading block text-xs text-slate-300 uppercase mb-1">Nữ</span>
+                                <span class="font-sans font-normal text-2xl text-fsvc-cyan">10 lần</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Khen thưởng -->
+                    <div class="fsvc-card rounded-2xl p-7 border-fsvc-cyan/40">
+                        <div class="w-12 h-12 rounded-xl bg-fsvc-cyan/15 border border-fsvc-cyan/45 flex items-center justify-center text-fsvc-cyan text-xl mb-5">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-3">Khen Thưởng & Cấp Đai</h3>
+                        <p class="text-slate-200 font-sans font-light text-sm leading-relaxed">
+                            Sau khi kết thúc các nội dung thi, BTC sẽ trao giấy chứng nhận Thủ khoa, Á khoa cho từng cấp thi và trao tặng đai cho tất cả các thí sinh trúng tuyển.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DẢI ĐAI TRANG TRÍ NGĂN CÁCH SECTION 4 -->
+        <div class="belt-divider flex items-center justify-center">
+            <div class="w-12 h-7 rounded-md bg-fsvc-blue border border-fsvc-cyan shadow-[0_0_18px_rgba(56,189,248,0.75)] flex items-center justify-center">
+                <span class="sub-heading text-[10px] text-white tracking-widest">FSVC</span>
+            </div>
+        </div>
+
+        <!-- SECTION 4: ĐIỀU 3 - ĐỐI TƯỢNG, HỒ SƠ, LỊCH TẬP & MỐC THỜI GIAN -->
+        <section id="ho-so-dang-ky" class="py-20 px-4 bg-fsvc-black">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <div class="section-heading-bar mb-3">
+                        <span>Điều 3 • Quy định dự thi</span>
+                    </div>
+                    <h2 class="major-heading text-3xl sm:text-4xl">
+                        Đối Tượng, Hồ Sơ & Lịch Trình
+                    </h2>
+                </div>
+
+                <!-- Điều kiện dự thi -->
+                <div class="fsvc-card rounded-2xl p-6 sm:p-8 mb-8 border-l-4 border-l-fsvc-cyan">
+                    <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-3">
+                        1. Đối tượng và điều kiện dự thi
+                    </h3>
+                    <p class="text-slate-200 font-sans font-light leading-relaxed">
+                        Dành cho các môn sinh đã tập luyện đầy đủ chương trình, có đủ sức khỏe, đảm bảo niên hạn và chuyên môn theo quy định, không vi phạm kỷ luật, đạo đức tác phong, quy chế chuyên môn của Bộ Môn Vovinam cũng như của trường THPT FPT Hà Nội.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                    <!-- 2. Hồ sơ đăng ký dự thi -->
+                    <div class="fsvc-card rounded-2xl p-7">
+                        <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-5">
+                            2. Hồ sơ đăng ký dự thi
+                        </h3>
+                        <ul class="space-y-3.5 text-slate-200 font-sans font-light text-sm sm:text-base leading-relaxed">
+                            <li class="flex items-start gap-3">
+                                <span class="sub-heading w-6 h-6 rounded-full bg-fsvc-blue/25 border border-fsvc-cyan text-fsvc-cyan text-xs flex items-center justify-center shrink-0 mt-0.5">a</span>
+                                <span>Bảng tổng hợp danh sách thí sinh dự thi có chữ ký xác nhận của GVCN <span class="sub-heading text-fsvc-cyan">[Mẫu 2]</span>;</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="sub-heading w-6 h-6 rounded-full bg-fsvc-blue/25 border border-fsvc-cyan text-fsvc-cyan text-xs flex items-center justify-center shrink-0 mt-0.5">b</span>
+                                <span>Đơn xin thi thăng cấp theo mẫu có dán 2 ảnh 2x3. <span class="sub-heading text-fsvc-cyan">[Mẫu 1]</span></span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="sub-heading w-6 h-6 rounded-full bg-fsvc-blue/25 border border-fsvc-cyan text-fsvc-cyan text-xs flex items-center justify-center shrink-0 mt-0.5">c</span>
+                                <span>Thẻ đẳng cấp photo <span class="text-slate-400">(dành cho các môn sinh thi lên Lam đai I – Lam đai III)</span></span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="sub-heading w-6 h-6 rounded-full bg-fsvc-cyan/20 border border-fsvc-cyan text-fsvc-cyan text-xs flex items-center justify-center shrink-0 mt-0.5">d</span>
+                                <span>Lệ phí thi: <span class="font-sans font-normal text-fsvc-cyan text-lg">150.000 đồng</span> <span class="text-slate-400">(đã bao gồm lệ thí thi và phí làm thẻ)</span></span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 3. Thời gian và địa điểm tập luyện -->
+                    <div class="fsvc-card rounded-2xl p-7 flex flex-col justify-between">
+                        <div>
+                            <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-5">
+                                3. Thời gian & Địa điểm tập luyện
+                            </h3>
+                            <div class="space-y-4">
+                                <div class="bg-black/55 border border-fsvc-cyan/20 rounded-xl p-4">
+                                    <p class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan mb-1.5">a. Thời gian</p>
+                                    <p class="text-white font-sans font-light">• Chiều thứ 3,5: 17h – 18h30</p>
+                                    <p class="text-white font-sans font-light mt-1">• Trưa 3,4,5,6: 11h – 12h hàng tuần.</p>
+                                </div>
+                                <div class="bg-black/55 border border-fsvc-cyan/20 rounded-xl p-4">
+                                    <p class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan mb-1">b. Địa điểm</p>
+                                    <p class="text-lg font-sans font-normal text-white">Sân võ 3.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Thời gian đăng ký và nơi nộp hồ sơ -->
+                <div class="fsvc-card rounded-2xl p-7 border border-fsvc-cyan/40">
+                    <h3 class="sub-heading text-2xl text-fsvc-cyan uppercase mb-6">
+                        4. Thời gian đăng ký & Nơi nộp hồ sơ thi
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                        <div class="bg-black/60 border border-fsvc-cyan/20 rounded-xl p-5">
+                            <span class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan block mb-1">a. Thời gian đăng ký</span>
+                            <p class="font-sans font-normal text-2xl text-white">25/11 – 14/12</p>
+                        </div>
+                        <div class="bg-black/60 border border-fsvc-cyan/20 rounded-xl p-5">
+                            <span class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan block mb-1">b. Thời gian nộp hồ sơ</span>
+                            <p class="font-sans font-normal text-2xl text-white">14/12 – 25/12</p>
+                        </div>
+                        <div class="bg-black/60 border border-fsvc-cyan/20 rounded-xl p-5">
+                            <span class="sub-heading text-xs uppercase tracking-wider text-fsvc-cyan block mb-1">c. Nơi nộp hồ sơ</span>
+                            <p class="font-sans font-light text-white text-base leading-snug">Bộ Môn Vovinam và CLB Vovinam trường THPT FPT.</p>
+                        </div>
+                    </div>
+
+                    <!-- Lưu ý quan trọng -->
+                    <div class="bg-gradient-to-r from-fsvc-blue/25 via-fsvc-blue/10 to-transparent border border-fsvc-cyan/45 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <i class="fa-solid fa-circle-info text-fsvc-cyan text-xl mt-0.5"></i>
+                            <p class="text-sm sm:text-base text-slate-100 font-sans font-light leading-relaxed">
+                                <span class="sub-heading text-fsvc-cyan uppercase">Lưu ý:</span> Các môn sinh, võ sinh chuẩn bị hồ sơ và lệ phí đầy đủ theo LỚP có xác nhận của GVCN trước khi nộp.
+                            </p>
+                        </div>
+                        <button type="button" onclick="switchView('register')" class="sub-heading inline-flex items-center justify-center gap-2 bg-fsvc-blue hover:bg-fsvc-electric text-white text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-xl border border-fsvc-cyan/60 transition shrink-0 cursor-pointer">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Điền đăng ký lớp ngay</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- VIEW 2: TRANG ĐIỀN THÔNG TIN ĐĂNG KÝ ĐẠI DIỆN LỚP (HIỆN RA KHI ẤN ĐĂNG KÝ) -->
+    <!-- ========================================================================= -->
+    <section id="view-register" class="hidden min-h-screen pt-28 pb-20 px-4 bg-fsvc-black relative overflow-hidden">
+        <!-- Nền Light Xanh -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[680px] h-[360px] bg-fsvc-blue/20 rounded-full blur-[140px]"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <!-- Thanh quay lại điều lệ + Tiêu đề -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                <div>
+                    <div class="section-heading-bar mb-2">
+                        <span>Cổng đăng ký trực tuyến • Đại diện lớp</span>
+                    </div>
+                    <h2 class="major-heading text-2xl sm:text-4xl">
+                        Đăng Ký Dự Thi Theo Lớp
+                    </h2>
+                    <p class="text-slate-300 font-sans font-light text-sm mt-1">
+                        Dành cho Đại diện lớp / Lớp trưởng tổng hợp danh sách môn sinh dự thi Kỳ thi Thăng đai Sơ đẳng Lần VI Năm 2027.
+                    </p>
+                </div>
+
+                <button type="button" onclick="switchView('charter')" class="sub-heading inline-flex items-center gap-2 bg-fsvc-surface hover:bg-slate-800 text-sky-200 text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-xl border border-fsvc-cyan/45 transition self-start cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-fsvc-cyan"></i>
+                    <span>Quay lại xem Điều lệ</span>
+                </button>
+            </div>
+
+            <!-- BƯỚC 1: THÔNG TIN LỚP & ĐẠI DIỆN LỚP -->
+            <div class="fsvc-card rounded-2xl p-6 sm:p-8 mb-6 border-l-4 border-l-fsvc-cyan">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-9 h-9 rounded-lg bg-fsvc-blue/25 border border-fsvc-cyan/45 flex items-center justify-center text-fsvc-cyan">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <h3 class="sub-heading text-xl sm:text-2xl text-fsvc-cyan uppercase">
+                        1. Thông Tin Lớp & Người Đại Diện
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div>
+                        <label for="reg-class-name" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Tên Lớp <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="reg-class-name" placeholder="VD: 12A6, 11A1, 10A3..." class="fsvc-input w-full rounded-xl px-4 py-3 text-sm">
+                    </div>
+
+                    <div>
+                        <label for="reg-gvcn" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Giáo Viên Chủ Nhiệm <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="reg-gvcn" placeholder="Họ và tên GVCN" class="fsvc-input w-full rounded-xl px-4 py-3 text-sm">
+                    </div>
+
+                    <div>
+                        <label for="reg-rep-name" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Họ Tên Đại Diện Lớp <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="reg-rep-name" placeholder="Họ tên người nộp hồ sơ" class="fsvc-input w-full rounded-xl px-4 py-3 text-sm">
+                    </div>
+
+                    <div>
+                        <label for="reg-rep-phone" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            SĐT / Zalo Liên Hệ <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="tel" id="reg-rep-phone" placeholder="VD: 0912345678" class="fsvc-input w-full rounded-xl px-4 py-3 text-sm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- BƯỚC 2: THÊM THÍ SINH VÀO DANH SÁCH LỚP -->
+            <div class="fsvc-card rounded-2xl p-6 sm:p-8 mb-6 border-l-4 border-l-sky-300">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-fsvc-cyan/15 border border-fsvc-cyan/45 flex items-center justify-center text-fsvc-cyan">
+                            <i class="fa-solid fa-user-plus"></i>
+                        </div>
+                        <h3 class="sub-heading text-xl sm:text-2xl text-fsvc-cyan uppercase">
+                            2. Nhập Thông Tin Môn Sinh Dự Thi
+                        </h3>
+                    </div>
+                    <span class="text-xs text-slate-400 font-sans font-light">Lệ phí quy định: 150.000 VNĐ / thí sinh</span>
+                </div>
+
+                <form id="add-student-form" onsubmit="addStudent(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
+                    <div class="lg:col-span-3">
+                        <label for="stu-name" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Họ và tên môn sinh <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="stu-name" required placeholder="Nguyễn Văn A" class="fsvc-input w-full rounded-xl px-3.5 py-2.5 text-sm">
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <label for="stu-code" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Mã học sinh <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="text" id="stu-code" required placeholder="HS123456" class="fsvc-input w-full rounded-xl px-3.5 py-2.5 text-sm uppercase">
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <label for="stu-dob" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Ngày sinh <span class="text-rose-400">*</span>
+                        </label>
+                        <input type="date" id="stu-dob" required class="fsvc-input w-full rounded-xl px-3.5 py-2.5 text-sm">
+                    </div>
+
+                    <div class="lg:col-span-1">
+                        <label for="stu-gender" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Giới tính
+                        </label>
+                        <select id="stu-gender" class="fsvc-input w-full rounded-xl px-2.5 py-2.5 text-sm">
+                            <option value="Nam">Nam</option>
+                            <option value="Nữ">Nữ</option>
+                        </select>
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <label for="stu-belt" class="sub-heading block text-xs uppercase tracking-wider text-slate-300 mb-2">
+                            Cấp đai đăng ký thi <span class="text-rose-400">*</span>
+                        </label>
+                        <select id="stu-belt" class="fsvc-input w-full rounded-xl px-3 py-2.5 text-sm">
+                            <option value="Lam đai (Lam trơn)">Lam đai (Lam trơn)</option>
+                            <option value="Lam đai I">Lam đai I</option>
+                            <option value="Lam đai II">Lam đai II</option>
+                            <option value="Lam đai III">Lam đai III</option>
+                        </select>
+                    </div>
+
+                    <div class="lg:col-span-2">
+                        <button type="submit" class="sub-heading w-full bg-gradient-to-r from-fsvc-blue to-blue-600 hover:from-fsvc-electric hover:to-fsvc-blue text-white text-xs sm:text-sm uppercase tracking-wider py-2.5 px-4 rounded-xl border border-fsvc-cyan/60 shadow-[0_0_16px_rgba(24,88,240,0.4)] transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-plus"></i>
+                            <span>Thêm vào DS</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Ghi chú bổ sung cho thí sinh -->
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="stu-card" class="sub-heading block text-xs uppercase tracking-wider text-slate-400 mb-1.5">
+                            Số thẻ đẳng cấp hiện tại (nếu thi lên Lam I – Lam III)
+                        </label>
+                        <input type="text" id="stu-card" placeholder="Bỏ trống nếu thi lên Lam trơn" class="fsvc-input w-full rounded-xl px-3.5 py-2 text-sm">
+                    </div>
+                    <div>
+                        <label for="stu-note" class="sub-heading block text-xs uppercase tracking-wider text-slate-400 mb-1.5">
+                            Ghi chú hồ sơ (Ảnh 2x3, Đơn mẫu 1, Thẻ photo...)
+                        </label>
+                        <input type="text" id="stu-note" placeholder="VD: Đã đủ đơn + 2 ảnh 2x3" class="fsvc-input w-full rounded-xl px-3.5 py-2 text-sm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- BƯỚC 3: BẢNG TỔNG HỢP DANH SÁCH THÍ SINH CỦA LỚP -->
+            <div class="fsvc-card rounded-2xl p-6 sm:p-8 border border-fsvc-cyan/35">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
+                    <div>
+                        <h3 class="sub-heading text-xl sm:text-2xl text-fsvc-cyan uppercase">
+                            3. Bảng Tổng Hợp Danh Sách Thí Sinh Lớp [Mẫu 2]
+                        </h3>
+                        <p class="text-xs text-slate-400 font-sans font-light mt-1">
+                            Kiểm tra kỹ thông tin trước khi xuất file hoặc gửi đăng ký cho Bộ Môn Vovinam & CLB FSVC.
+                        </p>
+                    </div>
+
+                    <!-- Thống kê sĩ số & tổng lệ phí -->
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="bg-black/65 border border-fsvc-cyan/30 rounded-xl px-4 py-2 text-center">
+                            <span class="sub-heading block text-[10px] uppercase text-slate-400">Tổng thí sinh</span>
+                            <span id="total-students" class="font-sans font-normal text-lg text-fsvc-cyan">0</span>
+                        </div>
+                        <div class="bg-black/65 border border-fsvc-cyan/30 rounded-xl px-4 py-2 text-center">
+                            <span class="sub-heading block text-[10px] uppercase text-slate-400">Tổng lệ phí dự kiến</span>
+                            <span id="total-fee" class="font-sans font-normal text-lg text-sky-200">0 đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bảng dữ liệu -->
+                <div class="overflow-x-auto rounded-xl border border-fsvc-cyan/25 mb-6">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-fsvc-blue/20 border-b border-fsvc-cyan/30 text-fsvc-cyan sub-heading text-xs uppercase tracking-wider">
+                                <th class="py-3.5 px-4">STT</th>
+                                <th class="py-3.5 px-4">Họ và tên</th>
+                                <th class="py-3.5 px-4">Mã HS</th>
+                                <th class="py-3.5 px-4">Ngày sinh</th>
+                                <th class="py-3.5 px-4">Giới tính</th>
+                                <th class="py-3.5 px-4">Cấp đai thi</th>
+                                <th class="py-3.5 px-4">Số thẻ / Ghi chú</th>
+                                <th class="py-3.5 px-4 text-right">Lệ phí</th>
+                                <th class="py-3.5 px-4 text-center">Xóa</th>
+                            </tr>
+                        </thead>
+                        <tbody id="student-table-body" class="divide-y divide-fsvc-cyan/15 text-sm font-sans font-light text-slate-200">
+                            <tr>
+                                <td colspan="9" class="py-10 text-center text-slate-400">
+                                    Chưa có thí sinh nào trong danh sách. Hãy nhập thông tin ở mục 2 phía trên để thêm vào danh sách lớp.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Các nút hành động: Xuất CSV & Gửi đăng ký -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pt-2">
+                    <button type="button" onclick="exportCSV()" class="sub-heading inline-flex items-center justify-center gap-2 bg-fsvc-surface hover:bg-slate-800 text-sky-200 text-xs sm:text-sm uppercase tracking-wider px-5 py-3.5 rounded-xl border border-fsvc-cyan/45 transition cursor-pointer">
+                        <i class="fa-solid fa-file-excel text-emerald-400"></i>
+                        <span>Tải file danh sách (.CSV)</span>
+                    </button>
+
+                    <button type="button" onclick="submitClassRegistration()" class="sub-heading inline-flex items-center justify-center gap-2 bg-gradient-to-r from-fsvc-blue to-fsvc-cyan hover:from-blue-500 hover:to-sky-300 text-fsvc-black text-xs sm:text-sm uppercase tracking-wider px-7 py-3.5 rounded-xl border border-fsvc-cyan shadow-[0_0_24px_rgba(56,189,248,0.45)] transition cursor-pointer">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Hoàn tất & Xác nhận đăng ký lớp</span>
+                    </button>
+                </div>
+
+                <!-- Thông báo xác nhận sau khi gửi -->
+                <div id="submit-feedback" class="hidden mt-6 rounded-2xl p-5 bg-emerald-950/50 border border-emerald-400/50 text-emerald-100">
+                    <!-- Nội dung render bằng JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-fsvc-carbon border-t border-fsvc-cyan/30 py-10 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-4">
+                <div class="h-12 px-3 rounded-lg bg-black border border-fsvc-cyan/40 flex flex-col items-center justify-center shrink-0">
+                    <span class="text-[6px] tracking-[0.18em] text-white/80 font-sans font-light uppercase whitespace-nowrap">FPT EDUCATION</span>
+                    <span class="major-heading-plain italic text-lg leading-none">
+                        <span class="text-[#FF0A0A]">FS</span><span class="text-white">VC</span>
+                    </span>
+                </div>
+                <div>
+                    <p class="major-heading-plain text-fsvc-cyan text-lg uppercase tracking-wider">
+                        KỲ THI THĂNG ĐAI SƠ ĐẲNG LẦN VI NĂM 2027
+                    </p>
+                    <p class="text-xs text-slate-300 font-sans font-light mt-0.5">
+                        Bộ Môn Vovinam & CLB Vovinam (FSVC) — Trường THPT FPT Hà Nội
+                    </p>
+                </div>
+            </div>
+            <p class="text-xs text-slate-400 font-sans font-light">
+                Kỷ niệm 89 năm thành lập Môn phái Vovinam Việt Võ Đạo (1938 – 2027)
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT ĐIỀU KHIỂN CHUYỂN TAB, CẤP ĐAI & FORM ĐĂNG KÝ -->
+    <script>
+        // 1. CHUYỂN ĐỔI GIỮA TRANG ĐIỀU LỆ VÀ TRANG ĐĂNG KÝ
+        function switchView(viewName) {
+            const charterView = document.getElementById('view-charter');
+            const registerView = document.getElementById('view-register');
+            const charterNavLinks = document.getElementById('charter-nav-links');
+            const btnNavRegister = document.getElementById('btn-nav-register');
+            const btnNavCharter = document.getElementById('btn-nav-charter');
+
+            if (viewName === 'register') {
+                charterView.classList.add('hidden');
+                registerView.classList.remove('hidden');
+                if (charterNavLinks) charterNavLinks.classList.remove('lg:flex');
+
+                btnNavRegister.classList.add('ring-2', 'ring-white');
+                btnNavCharter.classList.remove('ring-2', 'ring-fsvc-cyan');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                registerView.classList.add('hidden');
+                charterView.classList.remove('hidden');
+                if (charterNavLinks) charterNavLinks.classList.add('lg:flex');
+
+                btnNavRegister.classList.remove('ring-2', 'ring-white');
+                btnNavCharter.classList.add('ring-2', 'ring-fsvc-cyan');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // 2. DỮ LIỆU & TƯƠNG TÁC CẤP ĐAI Ở TRANG ĐIỀU LỆ
+        const beltData = [
+            {
+                badge: "Cấp Sơ Đẳng 1 • Lam Trơn (0 vạch vàng)",
+                title: "Thi lên Lam đai",
+                stripes: 0,
+                items: [
+                    "6 bộ kỹ thuật cơ bản (đấm, đá, chém, gạt, chỏ, tấn)",
+                    "Chiến lược 1 – 5",
+                    "12 Kỹ thuật khóa gỡ trình độ 1"
+                ],
+                note: "Nội dung khóa gỡ đánh đôi."
+            },
+            {
+                badge: "Cấp Sơ Đẳng 2 • Lam Đai I (1 vạch vàng)",
+                title: "Thi lên Lam đai I",
+                stripes: 1,
+                items: [
+                    "Nhập Môn quyền",
+                    "Chiến lược 6 – 10",
+                    "12 kỹ thuật phản đòn đấm trình độ 1 (Đánh đôi)"
+                ],
+                note: "Nội dung phản đòn đấm thực hiện đánh đôi."
+            },
+            {
+                badge: "Cấp Sơ Đẳng 3 • Lam Đai II (2 vạch vàng)",
+                title: "Thi lên Lam đai II",
+                stripes: 2,
+                items: [
+                    "Thập Tự quyền",
+                    "Chiến lược 11 – 15",
+                    "Phản đòn nắm tóc & Phản đòn nắm tay",
+                    "Phản đòn đá trình độ 1",
+                    "Khóa tay dắt 3, 4",
+                    "Đòn chân 1 – 4 & Ôm sau vòng gáy"
+                ],
+                note: "Các nội dung phản đòn, đòn chân đánh đôi."
+            },
+            {
+                badge: "Cấp Sơ Đẳng 4 • Lam Đai III (3 vạch vàng)",
+                title: "Thi lên Lam đai III",
+                stripes: 3,
+                items: [
+                    "Long Hổ Quyền",
+                    "Chiến lược 16 – 20",
+                    "Khóa tay dắt 5, 6",
+                    "Song luyện 1",
+                    "Xô ẩn đạp bụng 1, 2"
+                ],
+                note: "Các nội dung phản đòn, Song luyện đánh đôi."
+            }
+        ];
+
+        function selectBelt(index) {
+            const data = beltData[index];
+
+            for (let i = 0; i < 4; i++) {
+                const btn = document.getElementById(`bubble-${i}`);
+                if (i === index) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            }
+
+            for (let s = 1; s <= 3; s++) {
+                const stripeEl = document.getElementById(`stripe-${s}`);
+                if (s <= data.stripes) {
+                    stripeEl.classList.remove('opacity-0');
+                    stripeEl.classList.add('opacity-100');
+                } else {
+                    stripeEl.classList.remove('opacity-100');
+                    stripeEl.classList.add('opacity-0');
+                }
+            }
+
+            document.getElementById('belt-badge').textContent = data.badge;
+            document.getElementById('belt-title').textContent = data.title;
+
+            const listHtml = data.items.map(item => `
+                <li class="flex items-start gap-3">
+                    <i class="fa-solid fa-caret-right text-fsvc-cyan mt-1"></i>
+                    <span class="text-slate-100 font-sans font-light">${item}</span>
+                </li>
+            `).join('');
+
+            document.getElementById('belt-detail-box').innerHTML = `
+                <div class="flex items-center justify-between border-b border-fsvc-cyan/20 pb-3 mb-4">
+                    <span class="sub-heading text-fsvc-cyan uppercase tracking-wider text-lg">Nội dung kỹ thuật bắt buộc</span>
+                    <span class="sub-heading text-xs text-slate-400 uppercase">Điều 2 • Điều lệ</span>
+                </div>
+                <ul class="space-y-2.5 mb-4">
+                    ${listHtml}
+                </ul>
+                <div class="bg-fsvc-blue/20 border border-fsvc-cyan/40 rounded-xl px-4 py-2.5 text-sm font-sans font-light text-fsvc-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span><span class="sub-heading text-sky-200">Note:</span> ${data.note}</span>
+                </div>
+            `;
+        }
+
+        // 3. QUẢN LÝ DANH SÁCH ĐĂNG KÝ ĐẠI DIỆN LỚP
+        const FEE_PER_STUDENT = 150000;
+        let classStudents = [];
+
+        function formatCurrency(amount) {
+            return amount.toLocaleString('vi-VN') + ' đ';
+        }
+
+        function formatDateVN(dateStr) {
+            if (!dateStr) return '';
+            const parts = dateStr.split('-');
+            if (parts.length !== 3) return dateStr;
+            return `${parts[2]}/${parts[1]}/${parts[0]}`;
+        }
+
+        function addStudent(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('stu-name').value.trim();
+            const code = document.getElementById('stu-code').value.trim().toUpperCase();
+            const dob = document.getElementById('stu-dob').value;
+            const gender = document.getElementById('stu-gender').value;
+            const belt = document.getElementById('stu-belt').value;
+            const card = document.getElementById('stu-card').value.trim();
+            const note = document.getElementById('stu-note').value.trim();
+
+            if (!name || !code || !dob) return;
+
+            classStudents.push({
+                id: Date.now(),
+                name,
+                code,
+                dob,
+                gender,
+                belt,
+                card,
+                note
+            });
+
+            // Reset các trường nhập thí sinh
+            document.getElementById('stu-name').value = '';
+            document.getElementById('stu-code').value = '';
+            document.getElementById('stu-dob').value = '';
+            document.getElementById('stu-card').value = '';
+            document.getElementById('stu-note').value = '';
+            document.getElementById('stu-name').focus();
+
+            renderStudentTable();
+        }
+
+        function removeStudent(id) {
+            classStudents = classStudents.filter(s => s.id !== id);
+            renderStudentTable();
+        }
+
+        function renderStudentTable() {
+            const tbody = document.getElementById('student-table-body');
+            const totalStudentsEl = document.getElementById('total-students');
+            const totalFeeEl = document.getElementById('total-fee');
+
+            totalStudentsEl.textContent = classStudents.length;
+            totalFeeEl.textContent = formatCurrency(classStudents.length * FEE_PER_STUDENT);
+
+            if (classStudents.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="9" class="py-10 text-center text-slate-400">
+                            Chưa có thí sinh nào trong danh sách. Hãy nhập thông tin ở mục 2 phía trên để thêm vào danh sách lớp.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tbody.innerHTML = classStudents.map((stu, idx) => {
+                const extraInfo = [
+                    stu.card ? `Thẻ: ${stu.card}` : '',
+                    stu.note ? stu.note : ''
+                ].filter(Boolean).join(' • ') || '—';
+
+                return `
+                    <tr class="hover:bg-fsvc-blue/10 transition">
+                        <td class="py-3 px-4 font-normal text-slate-300">${idx + 1}</td>
+                        <td class="py-3 px-4 font-normal text-white">${stu.name}</td>
+                        <td class="py-3 px-4 text-fsvc-cyan font-normal">${stu.code}</td>
+                        <td class="py-3 px-4">${formatDateVN(stu.dob)}</td>
+                        <td class="py-3 px-4">${stu.gender}</td>
+                        <td class="py-3 px-4"><span class="px-2.5 py-1 rounded-md bg-fsvc-blue/20 border border-fsvc-cyan/30 text-sky-200 text-xs">${stu.belt}</span></td>
+                        <td class="py-3 px-4 text-xs text-slate-300">${extraInfo}</td>
+                        <td class="py-3 px-4 text-right font-normal text-sky-200">150.000 đ</td>
+                        <td class="py-3 px-4 text-center">
+                            <button type="button" onclick="removeStudent(${stu.id})" title="Xóa thí sinh" class="text-rose-400 hover:text-rose-300 p-1.5 rounded-lg hover:bg-rose-500/10 transition cursor-pointer">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function exportCSV() {
+            if (classStudents.length === 0) {
+                alert("Danh sách lớp đang trống. Vui lòng thêm ít nhất 1 thí sinh trước khi tải file.");
+                return;
+            }
+
+            const className = document.getElementById('reg-class-name').value.trim() || 'ChuaNhapLop';
+            const gvcn = document.getElementById('reg-gvcn').value.trim();
+            const repName = document.getElementById('reg-rep-name').value.trim();
+            const repPhone = document.getElementById('reg-rep-phone').value.trim();
+
+            let csv = "\uFEFF"; // UTF-8 BOM để mở Excel tiếng Việt không lỗi font
+            csv += `BẢNG TỔNG HỢP DANH SÁCH THÍ SINH DỰ THI THĂNG ĐAI SƠ ĐẲNG LẦN VI NĂM 2027\n`;
+            csv += `Lớp:,${className},GVCN:,${gvcn},Đại diện lớp:,${repName},SĐT:,${repPhone}\n\n`;
+            csv += `STT,Họ và tên,Mã học sinh,Ngày sinh,Giới tính,Cấp đai đăng ký thi,Số thẻ đẳng cấp,Ghi chú,Lệ phí (VNĐ)\n`;
+
+            classStudents.forEach((s, i) => {
+                csv += `${i + 1},"${s.name}","${s.code}","${formatDateVN(s.dob)}","${s.gender}","${s.belt}","${s.card}","${s.note}",${FEE_PER_STUDENT}\n`;
+            });
+
+            csv += `,,,,,,,Tổng cộng:,${classStudents.length * FEE_PER_STUDENT}\n`;
+
+            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Danh_Sach_Thi_Vovinam_Lop_${className}.csv`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function submitClassRegistration() {
+            const className = document.getElementById('reg-class-name').value.trim();
+            const gvcn = document.getElementById('reg-gvcn').value.trim();
+            const repName = document.getElementById('reg-rep-name').value.trim();
+            const repPhone = document.getElementById('reg-rep-phone').value.trim();
+            const feedbackEl = document.getElementById('submit-feedback');
+
+            if (!className || !gvcn || !repName || !repPhone) {
+                alert("Vui lòng điền đầy đủ thông tin ở Mục 1 (Tên lớp, GVCN, Họ tên đại diện lớp và SĐT liên hệ).");
+                return;
+            }
+
+            if (classStudents.length === 0) {
+                alert("Vui lòng thêm ít nhất 1 thí sinh vào danh sách lớp ở Mục 2.");
+                return;
+            }
+
+            const totalMoney = formatCurrency(classStudents.length * FEE_PER_STUDENT);
+
+            feedbackEl.classList.remove('hidden');
+            feedbackEl.innerHTML = `
+                <div class="flex items-start gap-3.5">
+                    <i class="fa-solid fa-circle-check text-emerald-400 text-2xl mt-0.5"></i>
+                    <div>
+                        <p class="sub-heading text-lg text-emerald-300 uppercase mb-1">
+                            Đã ghi nhận hồ sơ đăng ký lớp ${className}!
+                        </p>
+                        <p class="text-sm font-sans font-light leading-relaxed">
+                            Đại diện lớp <span class="font-normal text-white">${repName}</span> (${repPhone}) đã lập danh sách gồm <span class="font-normal text-white">${classStudents.length} thí sinh</span> (Tổng lệ phí: <span class="font-normal text-emerald-300">${totalMoney}</span>).
+                        </p>
+                        <p class="text-xs text-emerald-200/80 font-sans font-light mt-2">
+                            * Lưu ý: Đại diện lớp vui lòng tải file danh sách (.CSV), in Bảng tổng hợp [Mẫu 2] xin chữ ký xác nhận của GVCN ${gvcn}, kèm Đơn [Mẫu 1] (2 ảnh 2x3), thẻ đẳng cấp photo và lệ phí để nộp trực tiếp cho Bộ Môn Vovinam & CLB FSVC từ 14/12 – 25/12.
+                        </p>
+                    </div>
+                </div>
+            `;
+            feedbackEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            selectBelt(0);
+        });
+    </script>
+</body>
+</html>
